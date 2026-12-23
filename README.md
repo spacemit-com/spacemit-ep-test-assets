@@ -27,7 +27,7 @@ Every release archive unpacks directly into a standard Modelzoo hierarchy:
 
 | Release Tag | Archive | Contents | Size | SHA-256 |
 | --- | --- | --- | --- | --- |
-| `ep-e2e-v1` | `ep-e2e-models-v1.tar.gz` | 7 curated ONNX E2E models (`squeezenet1.1` fp32, `mobilenet_v1` int8, `mobilenet_v2` fp16, `mobilenet_v3_small` fp16, `vit_tiny` fp32, `yolov8n` int8/fp16) + 2 NPY test cases each | 59 MiB | `5ab870653c923a0ea8f605167c04359faf58ba5417273475f91cb5ac26c85e76` |
+| `ep-e2e-v1` | `ep-e2e-models-v1.tar.gz` | 6 curated ONNX E2E models (`mobilenet_v2` fp16, `resnet50` fp16/int8, `yolov8n` int8, `efficientnet_v1_b0` fp16, `vit_b_16` int8) + 2 NPY test cases each | 141.2 MiB | `2deb44fce03e0ed65d19e10e15d4371ae29719b9aad0b71192d5db41a62f758c` |
 
 ## Usage with `spacemit-ep`
 
